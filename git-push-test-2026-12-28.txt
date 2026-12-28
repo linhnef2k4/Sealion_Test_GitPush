@@ -1,0 +1,1 @@
+Synthetic Windows Git push detection test for December 28, 2026.
